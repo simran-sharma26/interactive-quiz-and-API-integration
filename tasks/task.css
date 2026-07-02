@@ -1,0 +1,211 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe,#43e97b);
+    background-size:300% 300%;
+    animation:bgAnimation 10s ease infinite;
+    display:flex;
+    flex-direction:column;
+    color:#fff;
+}
+
+@keyframes bgAnimation{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+header{
+    text-align:center;
+    padding:35px 20px;
+}
+
+header h1{
+    font-size:2.8rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding-bottom:40px;
+}
+
+.card{
+    width:500px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+.card h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#fff;
+}
+
+#question{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.btn-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.btn-grid button{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#fff;
+    color:#333;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.btn-grid button:hover{
+    background:#222;
+    color:#fff;
+    transform:scale(1.03);
+}
+
+#next-btn,
+#fetch-btn{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#ff9800;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+#next-btn:hover,
+#fetch-btn:hover{
+    background:#ff6f00;
+    transform:scale(1.04);
+}
+
+#score{
+    margin-top:20px;
+    text-align:center;
+    color:#ffe600;
+}
+
+#user-card{
+    text-align:center;
+}
+
+#user-image{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:20px;
+    background:white;
+}
+
+#user-name{
+    margin-bottom:10px;
+}
+
+#user-email{
+    margin-bottom:15px;
+    word-break:break-word;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:auto;
+    background:rgba(0,0,0,.2);
+}
+
+/* Tablet */
+
+@media(max-width:992px){
+
+    .container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+    }
+
+    header h1{
+        font-size:2.3rem;
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:1.8rem;
+    }
+
+    header p{
+        font-size:1rem;
+    }
+
+    .card{
+        width:100%;
+        padding:20px;
+    }
+
+    #user-image{
+        width:140px;
+        height:140px;
+    }
+
+    .btn-grid button,
+    #next-btn,
+    #fetch-btn{
+        font-size:15px;
+        padding:12px;
+    }
+
+}
